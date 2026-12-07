@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72 176 478 248" role="img" aria-label="SwiftDuet">
+  <g transform="translate(330 300) skewX(-12) translate(-300 -300)" fill="#0b7a70">
+    <path fill-rule="evenodd" d="M264 180H456A34 34 0 0 1 490 214V386A34 34 0 0 1 456 420H264A34 34 0 0 1 230 386V214A34 34 0 0 1 264 180ZM282 224H438A8 8 0 0 1 446 232V368A8 8 0 0 1 438 376H282A8 8 0 0 1 274 368V232A8 8 0 0 1 282 224Z"/>
+    <rect x="110" y="212" width="90" height="30" rx="15"/>
+    <rect x="50" y="285" width="150" height="30" rx="15"/>
+    <rect x="130" y="358" width="70" height="30" rx="15"/>
+  </g>
+</svg>

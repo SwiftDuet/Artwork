@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="SwiftDuet">
+  <defs>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="near"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="13" result="far"/>
+      <feMerge>
+        <feMergeNode in="far"/>
+        <feMergeNode in="near"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="#0d1217"/>
+  <g transform="translate(97.28 97.28) scale(1.3824)">
+  <g filter="url(#glow)" transform="translate(330 300) skewX(-12) translate(-300 -300)" fill="none" stroke="#74fbea" stroke-width="6" stroke-linejoin="round">
+    <rect x="230" y="180" width="260" height="240" rx="34"/>
+    <rect x="274" y="224" width="172" height="152" rx="8"/>
+    <rect x="110" y="212" width="90" height="30" rx="15"/>
+    <rect x="50" y="285" width="150" height="30" rx="15"/>
+    <rect x="130" y="358" width="70" height="30" rx="15"/>
+  </g>
+  </g>
+</svg>
